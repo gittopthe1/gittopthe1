@@ -91,12 +91,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gittopthe1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gittopthe1&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gittopthe1&theme=tokyonight" width="100%"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gittopthe1&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gittopthe1&theme=tokyonight"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=gittopthe1&theme=tokyonight&hide_border=true"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gittopthe1&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
 
 </div>
 
@@ -114,6 +114,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%"/>
 
-<sub>统计卡片由 github-readme-stats 等第三方公开服务生成</sub>
+<sub>统计卡片由第三方公开服务生成</sub>
 
 </div>
