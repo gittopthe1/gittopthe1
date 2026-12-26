@@ -8,8 +8,8 @@
 
 <p>
   <img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E8%B4%A1%E7%8C%AE-BossHunter%202k%2B%20%E2%AD%90-FF6B35?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PR-%E5%B7%B2%E6%8F%90%E4%BA%A4%2070%2B-2C9CDB?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/%E5%AE%A1%E6%A0%B8%E9%80%9A%E8%BF%87-40%2B%20Approved-2EA44F?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PR-%E5%B7%B2%E6%8F%90%E4%BA%A4%2088-2C9CDB?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/%E5%AE%A1%E6%A0%B8%E9%80%9A%E8%BF%87-74%20Approved-2EA44F?style=for-the-badge&logo=checkmarx&logoColor=white"/>
 </p>
 
 **AI 应用开发工程师方向** —— 专注 Agent 系统、RAG 检索增强与 NLP 模型落地。
@@ -21,9 +21,9 @@
 
 ## 🏆 开源贡献 · [BossHunter](https://github.com/shengjidaguai-china/BossHunter)
 
-> **2,000+ ⭐ Star 开源项目贡献者**（282 Forks）—— 一款 AI 驱动的求职自动化工具
+> **2,000+ ⭐ Star 开源项目贡献者**（283 Forks）—— 一款 AI 驱动的求职自动化工具
 
-为 BossHunter 提交 **70+ 个 PR**（一个问题一个 PR，全部可复现 + 回归测试），**40+ 已获维护者 Approved，持续合并中，0 被拒**。贡献覆盖安全加固、正确性修复与健壮性治理，包括 4 个安全漏洞修复：
+为 BossHunter 提交 **88 个 PR**（一个问题一个 PR，全部可复现 + 回归测试），**74 个已获维护者 Approved，其中 6 个已合并进主分支、67 个待合并，0 被维护者拒绝**（另有 3 个重复项自行关闭）。贡献覆盖安全加固、正确性修复与健壮性治理，包括 4 个安全漏洞修复：
 
 | 🔐 安全修复 | 说明 |
 |---|---|
