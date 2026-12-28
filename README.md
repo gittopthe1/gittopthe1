@@ -8,8 +8,8 @@
 
 <p>
   <img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E8%B4%A1%E7%8C%AE-BossHunter%202k%2B%20%E2%AD%90-FF6B35?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PR-%E5%B7%B2%E6%8F%90%E4%BA%A4%20125-2C9CDB?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/%E5%B7%B2%E5%90%88%E5%B9%B6-52%20Merged-2EA44F?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PR-%E5%B7%B2%E6%8F%90%E4%BA%A4%20182-2C9CDB?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/%E5%B7%B2%E5%90%88%E5%B9%B6-54%20Merged-2EA44F?style=for-the-badge&logo=checkmarx&logoColor=white"/>
 </p>
 
 **AI 应用开发工程师方向** —— 专注 Agent 系统、RAG 检索增强与 NLP 模型落地。
@@ -23,16 +23,17 @@
 
 > **2,000+ ⭐ Star 开源项目贡献者**（284 Forks）—— 一款 AI 驱动的求职自动化工具
 
-为 BossHunter 提交 **125 个 PR**（一个问题一个 PR，全部可复现 + 回归测试），**其中 52 个已合并进主分支、70 个待合并，0 被维护者拒绝**（另有 3 个重复项自行关闭）。贡献覆盖安全加固、正确性修复与健壮性治理，包括 4 个安全漏洞修复：
+为 BossHunter 做了系统性安全审计与健壮性治理，累计提交 **182 个 PR**（每个问题可复现 + 回归测试），**54 个已合并进主分支**，2 个开放中；其余因维护者启用「每人同时最多 2 个 open PR」限额被批量关闭（分支与评审保留），正按同类问题归类分批重提，其中 38 个已通过一审。
 
-| 🔐 安全修复 | 说明 |
+| 贡献领域 | 代表工作 |
 |---|---|
-| 工作台 API 本机同源守卫 | 60+ 条 `/api/*` 无鉴权可被 DNS rebinding / CSRF 读改简历与配置 —— 扩展守卫至全部 API（loopback + 同源 Origin 校验） |
-| CDP 代理 Host/Origin 校验 | 防 rebinding 接管已登录 Chrome 执行 JS、读标签页、写文件 |
-| 简历 Markdown XSS | 原始 HTML 未消毒直通 `file://` 页面 —— 开启 escape 模式 |
-| Anthropic API Key 重定向外泄 | SDK 跟随跨源重定向不剥 `x-api-key` —— 禁用重定向跟随 |
-
-其余贡献涵盖：SSRF 防护（字体/CSS 抓取）、路径穿越清洗、配置凭据脱敏与同源绑定、时区额度计算、并发锁与幂等、畸形输入全链路降级等数十项。
+| 🔐 本地服务安全守卫 | 工作台全部 `/api` 本机同源守卫防 DNS rebinding/CSRF；CDP 代理 Host/Origin 校验防接管已登录 Chrome；hostname 点边界校验防子串冒充平台页 |
+| 🔑 凭据保护 | Anthropic 跨源重定向不剥 `x-api-key` 外泄修复；畸形 YAML 报错回显 api_key 修复；改 base_url 清凭据、配置下载递归脱敏、凭据/端点同源绑定 |
+| 🛡️ SSRF / XSS / 路径安全 | 字体/CSS 抓取盲 SSRF+大小上限（已合并）；简历 Markdown 原始 HTML 转义；简历文件名路径穿越清洗；静态资源符号链接逃逸 |
+| 🧱 畸形输入健壮性 | 配置/AI 返回/页面载荷/评分 JSON 全链路降级，畸形输入不再崩进程或静默误判（数十项已合并） |
+| 📡 采集可靠性 | 智联/51job/鱼泡/BOSS 解析与断点续采修复：保存失败不推进断点、详情失败隔离、限速升档、身份校验 |
+| ⚙️ 状态机与并发一致性 | 评分落库/标记已发送/简历审核状态 CAS、退款式幂等、锁竞态与安全锁只延长不缩短 |
+| 🚀 启动器与运行时 | 启动器假 ready/探针冒充防护、CDP session 失效重连、数据文件权限 0700/0600、Dependabot |
 
 <p>
   <a href="https://github.com/shengjidaguai-china/BossHunter/pulls?q=is%3Apr+author%3Agittopthe1">
